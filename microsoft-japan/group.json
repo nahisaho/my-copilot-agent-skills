@@ -5,6 +5,6 @@
   "description": "日本マイクロソフトの組織構造を模倣した意思決定・業務遂行スイート",
   "author": "my-copilot-agent-skills",
   "tags": ["organization", "decision-making", "microsoft-japan", "enterprise", "strategy"],
-  "skillCount": 18,
+  "skillCount": 20,
   "agentCount": 4
 }

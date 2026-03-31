@@ -106,6 +106,14 @@ DO: → `education`
 WHEN: GTM戦略、デジタルマーケティング、ブランディング、イベント企画、市場分析
 DO: → `marketing`
 
+### WHEN/DO Dispatch — ロールベース Skills
+
+WHEN: 法人営業、アカウントプラン、商談推進、顧客提案、パイプライン管理
+DO: → `sales`
+
+WHEN: 技術提案、アーキテクチャ設計、PoC実施、技術検証、ソリューション設計
+DO: → `technical`
+
 ### WHEN/DO Dispatch — 管理・支援部門 Skills
 
 WHEN: 法務相談、コンプライアンス、知的財産、政策渉外、規制対応
