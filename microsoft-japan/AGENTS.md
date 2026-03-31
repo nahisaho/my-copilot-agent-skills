@@ -36,7 +36,10 @@ description: |
 │   ├── モビリティサービス事業本部
 │   ├── カスタマーサクセス事業本部
 │   ├── サービス事業本部
-│   └── カスタマーサービス&サポート本部
+│   ├── カスタマーサービス&サポート本部
+│   └── 文教営業統括本部（教育）
+├── マーケティング&コミュニケーションズ
+│   └── Modern Work GTM本部
 └── 管理・支援部門
     ├── 政策渉外・法務本部
     ├── 人事本部
@@ -92,6 +95,12 @@ DO: → `professional-services`
 
 WHEN: テクニカルサポート、障害対応、SLA管理、カスタマーケア
 DO: → `customer-service-support`
+
+WHEN: 教育ICT、GIGAスクール、文教ソリューション、学校DX、教育AI活用
+DO: → `education`
+
+WHEN: GTM戦略、デジタルマーケティング、ブランディング、イベント企画、市場分析
+DO: → `marketing`
 
 ### WHEN/DO Dispatch — 管理・支援部門 Skills
 

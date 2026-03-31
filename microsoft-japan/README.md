@@ -33,6 +33,8 @@
 | `customer-success` | カスタマーサクセス事業本部 |
 | `professional-services` | サービス事業本部 |
 | `customer-service-support` | カスタマーサービス&サポート本部 |
+| `education` | 文教営業統括本部（教育） |
+| `marketing` | マーケティング&コミュニケーションズ / Modern Work GTM本部 |
 
 ### 管理・支援部門 Skills
 
