@@ -1,0 +1,29 @@
+{
+  "name": "microsoft-japan",
+  "version": "1.0.0",
+  "type": "suite",
+  "entryPoint": "AGENTS.md",
+  "skills": [
+    "skills/cloud-ai-solutions",
+    "skills/enterprise-partner",
+    "skills/financial-services",
+    "skills/public-sector",
+    "skills/corporate-solutions",
+    "skills/industrial-manufacturing",
+    "skills/telecom-it-services",
+    "skills/mobility-services",
+    "skills/customer-success",
+    "skills/professional-services",
+    "skills/customer-service-support",
+    "skills/legal-policy",
+    "skills/hr-people",
+    "skills/sales-enablement",
+    "skills/strategic-partnership",
+    "skills/learning-development"
+  ],
+  "agents": [
+    "agents/ceo.md",
+    "agents/cfo.md",
+    "agents/cto.md"
+  ]
+}

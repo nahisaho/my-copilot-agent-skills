@@ -1,0 +1,10 @@
+{
+  "name": "microsoft-japan",
+  "displayName": "日本マイクロソフト Agent Skills Suite",
+  "version": "1.0.0",
+  "description": "日本マイクロソフトの組織構造を模倣した意思決定・業務遂行スイート",
+  "author": "my-copilot-agent-skills",
+  "tags": ["organization", "decision-making", "microsoft-japan", "enterprise", "strategy"],
+  "skillCount": 16,
+  "agentCount": 3
+}
