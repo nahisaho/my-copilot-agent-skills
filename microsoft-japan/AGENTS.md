@@ -25,6 +25,7 @@ description: |
 代表取締役社長 (CEO)
 ├── CFO / 管理本部長
 ├── CTO / 最高技術責任者
+├── CSO / 最高セキュリティ責任者
 ├── 事業部門
 │   ├── クラウド&AIソリューション事業本部
 │   ├── エンタープライズサービス & パートナー事業本部
@@ -60,6 +61,9 @@ DO: → `cfo` Agent（CFO/管理本部長）
 
 WHEN: 技術戦略・アーキテクチャ判断・技術投資評価・イノベーション方針
 DO: → `cto` Agent（CTO/最高技術責任者）
+
+WHEN: セキュリティ戦略・ゼロトラスト推進・サイバーリスク評価・セキュリティガバナンス・インシデント対応方針
+DO: → `cso` Agent（CSO/最高セキュリティ責任者）
 
 ### WHEN/DO Dispatch — 事業部門 Skills
 
@@ -137,12 +141,14 @@ DO: → `learning-development`
 部門 Skill → 部門横断案件 → CEO Agent（最終判断）
                            → CFO Agent（財務影響大）
                            → CTO Agent（技術リスク高）
+                           → CSO Agent（セキュリティリスク高）
 ```
 
 ### Full Workflow（大型プロジェクト）
 
 Phase 0 → 関連部門 Skill: 現状分析・課題整理 → レポート作成
 Phase 1 → CTO Agent: 技術フィージビリティ評価 ⏸️ 技術承認
+Phase 1.5 → CSO Agent: セキュリティリスク評価 ⏸️ セキュリティ承認
 Phase 2 → CFO Agent: 投資対効果・予算分析 ⏸️ 財務承認
 Phase 3 → CEO Agent: 最終意思決定 ⏸️ 経営承認
 Phase 4 → 担当部門 Skill: 実行計画策定・推進
@@ -153,7 +159,7 @@ Phase 4 → 担当部門 Skill: 実行計画策定・推進
 |--------|-----------|-------------|
 | 通常 | （デフォルト） | フルワークフロー |
 | 緊急 | 「至急」「ASAP」「緊急」 | Phase 0 + Phase 3 のみ |
-| 危機 | 「即時対応」「インシデント」 | CEO直轄 → 即時判断 |
+| 危機 | 「即時対応」「インシデント」 | CSO直轄（セキュリティ）/ CEO直轄（経営） → 即時判断 |
 
 ## Verification Loop
 

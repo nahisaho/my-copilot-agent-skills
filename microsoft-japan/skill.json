@@ -26,6 +26,7 @@
   "agents": [
     "agents/ceo.md",
     "agents/cfo.md",
-    "agents/cto.md"
+    "agents/cto.md",
+    "agents/cso.md"
   ]
 }
